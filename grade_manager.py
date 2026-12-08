@@ -1,5 +1,5 @@
 # Dict keyed by Student ID (S1, S2...) so duplicate names don't overwrite each other.
-# (Not a set: unordered/no key-value pairs. Not a tuple: immutable.)
+# (Not a set: unordered/no key-value pairs. Not a tuple: immutable.\ and not a list: no unique keys for searching/editing/deleting.)
 students = {}
 
 
